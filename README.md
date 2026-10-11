@@ -33,14 +33,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0226-invert-binary-tree](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0226-invert-binary-tree/) | undefined |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | undefined |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0226-invert-binary-tree](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0226-invert-binary-tree/) | undefined |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | undefined |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0226-invert-binary-tree](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0226-invert-binary-tree/) | undefined |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | undefined |
 ## 最近公共祖先
 | Problem Name | Difficulty |
@@ -67,4 +70,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0739-daily-temperatures](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0739-daily-temperatures/) | undefined |
+## Breadth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0226-invert-binary-tree](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0226-invert-binary-tree/) | undefined |
 <!---LeetCode Topics End-->
