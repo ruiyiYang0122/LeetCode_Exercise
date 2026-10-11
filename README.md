@@ -54,8 +54,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0234-palindrome-linked-list](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0234-palindrome-linked-list/) | undefined |
+| [0739-daily-temperatures](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0739-daily-temperatures/) | undefined |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0234-palindrome-linked-list](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0234-palindrome-linked-list/) | undefined |
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0739-daily-temperatures](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0739-daily-temperatures/) | undefined |
+## Monotonic Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0739-daily-temperatures](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0739-daily-temperatures/) | undefined |
 <!---LeetCode Topics End-->
