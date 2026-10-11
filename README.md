@@ -28,4 +28,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0160-intersection-of-two-linked-lists](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0160-intersection-of-two-linked-lists/) | undefined |
+## Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | undefined |
+## Depth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | undefined |
+## Binary Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | undefined |
+## 最近公共祖先
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | undefined |
+## Binary Lifting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | undefined |
 <!---LeetCode Topics End-->
