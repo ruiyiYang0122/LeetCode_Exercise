@@ -24,10 +24,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0160-intersection-of-two-linked-lists](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0160-intersection-of-two-linked-lists/) | undefined |
+| [0234-palindrome-linked-list](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0234-palindrome-linked-list/) | undefined |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0160-intersection-of-two-linked-lists](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0160-intersection-of-two-linked-lists/) | undefined |
+| [0234-palindrome-linked-list](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0234-palindrome-linked-list/) | undefined |
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -48,4 +50,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | undefined |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0234-palindrome-linked-list](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0234-palindrome-linked-list/) | undefined |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0234-palindrome-linked-list](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0234-palindrome-linked-list/) | undefined |
 <!---LeetCode Topics End-->
