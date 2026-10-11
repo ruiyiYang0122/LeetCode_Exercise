@@ -18,9 +18,9 @@ public:
         ListNode* hb = headB;
 
         while (ha != hb) {//当 ha 和 hb 不相等时，持续循环移动
-            if(ha == NULL)ha=headA; //如果 ha 走到了链表 A 的末尾（NULL），则将 ha 重新指向链表 A 的头节点 (headA)
+            if(ha == NULL)ha=headB; //如果 ha 走到了链表 A 的末尾（NULL），则将 ha 重新指向链表 A 的头节点 (headA)
             else ha = ha->next; // 否则，正常向后移动一步 (ha = ha->next)
-            if(hb == NULL)hb=headB; // 如果 hb 走到了链表 B 的末尾（NULL），则将 hb 重新指向链表 B 的头节点 (headB)；
+            if(hb == NULL)hb=headA; // 如果 hb 走到了链表 B 的末尾（NULL），则将 hb 重新指向链表 B 的头节点 (headB)；
             else hb = hb->next; // 否则，正常向后移动一步 (hb = hb->next)。
         }
         return ha; // 返回结果：此时 ha 和 hb 相同，可能是相交节点，也可能是 NULL（无相交）
