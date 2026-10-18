@@ -31,7 +31,7 @@ public:
             return nums[k];
         int partition = nums[l], i = l - 1, j = r + 1;
         while (i < j) {
-            do i++; while (nums[i] < partition);
+            do i++; while (nums[i] < partition);//先执行一次，然后while判断是否继续执行
             do j--; while (nums[j] > partition);
             if (i < j)
                 swap(nums[i], nums[j]);
