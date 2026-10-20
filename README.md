@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0207-course-schedule](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0207-course-schedule/) | undefined |
 | [0226-invert-binary-tree](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0226-invert-binary-tree/) | undefined |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | undefined |
 ## Binary Tree
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0207-course-schedule](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0207-course-schedule/) | undefined |
 | [0226-invert-binary-tree](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0226-invert-binary-tree/) | undefined |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -100,4 +102,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0215-kth-largest-element-in-an-array/) | undefined |
+## Graph
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0207-course-schedule](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0207-course-schedule/) | undefined |
+## Topological Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0207-course-schedule](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0207-course-schedule/) | undefined |
+## 有向无环图
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0207-course-schedule](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0207-course-schedule/) | undefined |
 <!---LeetCode Topics End-->
