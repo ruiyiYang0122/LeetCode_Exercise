@@ -1,4 +1,4 @@
-class Solution {
+/*class Solution {
 public:
     int rob(vector<int>& nums) {
         // f[i]：考虑第 0 到第 i 间房屋，能偷到的最大金额
@@ -54,3 +54,25 @@ public:
 
 // 时间复杂度：O(n)，遍历所有房屋
 // 空间复杂度：O(n)，使用三个数组保存状态
+*/
+class Solution {
+public:
+    int rob(vector<int>& nums) {
+        vector<int> f; //f[i]：考虑第 0 到第 i 间房屋，能偷到的最大金额
+        for(int i = 0;i<nums.size();i++){
+            if(i==0)f.push_back(nums[i]);
+            else if (i==1){
+                int yes = nums[i];
+                int no = f[i-1];
+                f.push_back(max(yes,no));
+            }
+            else{
+                int yes = f[i-2]+nums[i];
+                int no = f[i-1];
+                f.push_back(max(yes,no));
+            }
+        }
+        return f[nums.size()-1];
+
+    }
+};
