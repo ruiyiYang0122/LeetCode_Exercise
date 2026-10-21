@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0200-number-of-islands](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0200-number-of-islands/) | undefined |
 | [0207-course-schedule](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0207-course-schedule/) | undefined |
 | [0226-invert-binary-tree](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0226-invert-binary-tree/) | undefined |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | undefined |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0200-number-of-islands](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0200-number-of-islands/) | undefined |
 | [0215-kth-largest-element-in-an-array](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0215-kth-largest-element-in-an-array/) | undefined |
 | [0221-maximal-square](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0221-maximal-square/) | undefined |
 | [0739-daily-temperatures](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0739-daily-temperatures/) | undefined |
@@ -78,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0200-number-of-islands](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0200-number-of-islands/) | undefined |
 | [0207-course-schedule](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0207-course-schedule/) | undefined |
 | [0226-invert-binary-tree](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0226-invert-binary-tree/) | undefined |
 ## Dynamic Programming
@@ -87,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0200-number-of-islands](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0200-number-of-islands/) | undefined |
 | [0221-maximal-square](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0221-maximal-square/) | undefined |
 ## Divide and Conquer
 | Problem Name | Difficulty |
@@ -116,4 +120,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0207-course-schedule/) | undefined |
+## Union Find
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0200-number-of-islands](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0200-number-of-islands/) | undefined |
 <!---LeetCode Topics End-->
