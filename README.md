@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0155-min-stack](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0155-min-stack/) | undefined |
 | [0208-implement-trie-prefix-tree](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0208-implement-trie-prefix-tree/) | undefined |
 ## Trie
 | Problem Name | Difficulty |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0155-min-stack](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0155-min-stack/) | undefined |
 | [0234-palindrome-linked-list](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0234-palindrome-linked-list/) | undefined |
 | [0739-daily-temperatures](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0739-daily-temperatures/) | undefined |
 ## Recursion
