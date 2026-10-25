@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0139-word-break](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0139-word-break/) | undefined |
 | [0208-implement-trie-prefix-tree](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0208-implement-trie-prefix-tree/) | undefined |
+| [0647-palindromic-substrings](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0647-palindromic-substrings/) | undefined |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0148-sort-list/) | undefined |
 | [0160-intersection-of-two-linked-lists](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0160-intersection-of-two-linked-lists/) | undefined |
 | [0234-palindrome-linked-list](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0234-palindrome-linked-list/) | undefined |
+| [0647-palindromic-substrings](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0647-palindromic-substrings/) | undefined |
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -113,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0152-maximum-product-subarray/) | undefined |
 | [0198-house-robber](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0198-house-robber/) | undefined |
 | [0221-maximal-square](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0221-maximal-square/) | undefined |
+| [0647-palindromic-substrings](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0647-palindromic-substrings/) | undefined |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
