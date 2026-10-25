@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0152-maximum-product-subarray](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0152-maximum-product-subarray/) | undefined |
 | [0169-majority-element](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0169-majority-element/) | undefined |
 | [0198-house-robber](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0198-house-robber/) | undefined |
 | [0200-number-of-islands](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0200-number-of-islands/) | undefined |
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0152-maximum-product-subarray](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0152-maximum-product-subarray/) | undefined |
 | [0198-house-robber](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0198-house-robber/) | undefined |
 | [0221-maximal-square](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0221-maximal-square/) | undefined |
 ## Matrix
