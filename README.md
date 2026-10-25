@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0146-lru-cache](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0146-lru-cache/) | undefined |
 | [0155-min-stack](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0155-min-stack/) | undefined |
 | [0208-implement-trie-prefix-tree](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0208-implement-trie-prefix-tree/) | undefined |
 ## Trie
@@ -15,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0146-lru-cache](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0146-lru-cache/) | undefined |
 | [0160-intersection-of-two-linked-lists](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0160-intersection-of-two-linked-lists/) | undefined |
 | [0169-majority-element](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0169-majority-element/) | undefined |
 | [0208-implement-trie-prefix-tree](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0208-implement-trie-prefix-tree/) | undefined |
@@ -25,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0146-lru-cache](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0146-lru-cache/) | undefined |
 | [0148-sort-list](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0148-sort-list/) | undefined |
 | [0160-intersection-of-two-linked-lists](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0160-intersection-of-two-linked-lists/) | undefined |
 | [0206-reverse-linked-list](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0206-reverse-linked-list/) | undefined |
@@ -155,4 +158,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0148-sort-list](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0148-sort-list/) | undefined |
+## Doubly-Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0146-lru-cache](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0146-lru-cache/) | undefined |
 <!---LeetCode Topics End-->
