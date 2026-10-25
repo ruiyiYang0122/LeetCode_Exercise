@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0136-single-number](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0136-single-number/) | undefined |
 | [0139-word-break](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0139-word-break/) | undefined |
 | [0152-maximum-product-subarray](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0152-maximum-product-subarray/) | undefined |
 | [0169-majority-element](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0169-majority-element/) | undefined |
@@ -186,4 +187,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0139-word-break](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0139-word-break/) | undefined |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0136-single-number](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0136-single-number/) | undefined |
 <!---LeetCode Topics End-->
