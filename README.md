@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0141-linked-list-cycle](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0141-linked-list-cycle/) | undefined |
 | [0146-lru-cache](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0146-lru-cache/) | undefined |
 | [0160-intersection-of-two-linked-lists](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0160-intersection-of-two-linked-lists/) | undefined |
 | [0169-majority-element](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0169-majority-element/) | undefined |
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0141-linked-list-cycle](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0141-linked-list-cycle/) | undefined |
 | [0146-lru-cache](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0146-lru-cache/) | undefined |
 | [0148-sort-list](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0148-sort-list/) | undefined |
 | [0160-intersection-of-two-linked-lists](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0160-intersection-of-two-linked-lists/) | undefined |
@@ -35,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0141-linked-list-cycle](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0141-linked-list-cycle/) | undefined |
 | [0148-sort-list](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0148-sort-list/) | undefined |
 | [0160-intersection-of-two-linked-lists](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0160-intersection-of-two-linked-lists/) | undefined |
 | [0234-palindrome-linked-list](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0234-palindrome-linked-list/) | undefined |
@@ -162,4 +165,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0146-lru-cache](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0146-lru-cache/) | undefined |
+## Floyd 判圈算法
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0141-linked-list-cycle](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0141-linked-list-cycle/) | undefined |
 <!---LeetCode Topics End-->
