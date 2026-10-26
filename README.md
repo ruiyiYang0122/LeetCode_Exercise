@@ -202,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0136-single-number](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0136-single-number/) | undefined |
+| [0461-hamming-distance](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0461-hamming-distance/) | undefined |
 ## 背包问题
 | Problem Name | Difficulty |
 | ------- | ------- |
