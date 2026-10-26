@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0215-kth-largest-element-in-an-array/) | undefined |
 | [0221-maximal-square](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0221-maximal-square/) | undefined |
 | [0238-product-of-array-except-self](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0238-product-of-array-except-self/) | undefined |
+| [0322-coin-change](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0322-coin-change/) | undefined |
 | [0739-daily-temperatures](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0739-daily-temperatures/) | undefined |
 ## Monotonic Stack
 | Problem Name | Difficulty |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0200-number-of-islands/) | undefined |
 | [0207-course-schedule](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0207-course-schedule/) | undefined |
 | [0226-invert-binary-tree](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0226-invert-binary-tree/) | undefined |
+| [0322-coin-change](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0322-coin-change/) | undefined |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -117,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0152-maximum-product-subarray/) | undefined |
 | [0198-house-robber](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0198-house-robber/) | undefined |
 | [0221-maximal-square](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0221-maximal-square/) | undefined |
+| [0322-coin-change](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0322-coin-change/) | undefined |
 | [0647-palindromic-substrings](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0647-palindromic-substrings/) | undefined |
 ## Matrix
 | Problem Name | Difficulty |
@@ -197,4 +200,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0136-single-number](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0136-single-number/) | undefined |
+## 背包问题
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0322-coin-change](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0322-coin-change/) | undefined |
+## 完全背包
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0322-coin-change](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0322-coin-change/) | undefined |
 <!---LeetCode Topics End-->
