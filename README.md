@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0128-longest-consecutive-sequence/) | undefined |
 | [0139-word-break](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0139-word-break/) | undefined |
 | [0141-linked-list-cycle](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0141-linked-list-cycle/) | undefined |
 | [0142-linked-list-cycle-ii](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0142-linked-list-cycle-ii/) | undefined |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0128-longest-consecutive-sequence/) | undefined |
 | [0136-single-number](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0136-single-number/) | undefined |
 | [0139-word-break](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0139-word-break/) | undefined |
 | [0152-maximum-product-subarray](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0152-maximum-product-subarray/) | undefined |
@@ -156,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union Find
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0128-longest-consecutive-sequence/) | undefined |
 | [0200-number-of-islands](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0200-number-of-islands/) | undefined |
 ## Counting
 | Problem Name | Difficulty |
