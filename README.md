@@ -25,12 +25,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0160-intersection-of-two-linked-lists/) | undefined |
 | [0169-majority-element](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0169-majority-element/) | undefined |
 | [0208-implement-trie-prefix-tree](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0208-implement-trie-prefix-tree/) | undefined |
+| [0438-find-all-anagrams-in-a-string](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0438-find-all-anagrams-in-a-string/) | undefined |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | undefined |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0139-word-break](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0139-word-break/) | undefined |
 | [0208-implement-trie-prefix-tree](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0208-implement-trie-prefix-tree/) | undefined |
+| [0438-find-all-anagrams-in-a-string](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0438-find-all-anagrams-in-a-string/) | undefined |
 | [0647-palindromic-substrings](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0647-palindromic-substrings/) | undefined |
 ## Linked List
 | Problem Name | Difficulty |
@@ -222,4 +224,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0494-target-sum](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0494-target-sum/) | undefined |
+## Sliding Window
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0438-find-all-anagrams-in-a-string](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0438-find-all-anagrams-in-a-string/) | undefined |
 <!---LeetCode Topics End-->
