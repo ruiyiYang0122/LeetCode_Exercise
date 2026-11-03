@@ -20,6 +20,7 @@ public:
         dp[0] = 1;
         for(int i = 0;i<nums.size();i++){
             int tmp = nums[i];
+            //注意边界条件j是大于等于tmp，必须包含 j == tmp，因为当前数字自己就能凑出和 tmp
             for(int j = target;j>=tmp;j--){
                 dp[j] = dp[j] || dp[j-tmp];
             }
