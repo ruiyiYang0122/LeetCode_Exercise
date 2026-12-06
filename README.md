@@ -106,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0221-maximal-square](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0221-maximal-square/) | undefined |
 | [0238-product-of-array-except-self](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0238-product-of-array-except-self/) | undefined |
 | [0322-coin-change](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0322-coin-change/) | undefined |
+| [0406-queue-reconstruction-by-height](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0406-queue-reconstruction-by-height/) | undefined |
 | [0416-partition-equal-subset-sum](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0416-partition-equal-subset-sum/) | undefined |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | undefined |
 | [0494-target-sum](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0494-target-sum/) | undefined |
@@ -153,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0148-sort-list/) | undefined |
 | [0169-majority-element](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0169-majority-element/) | undefined |
 | [0215-kth-largest-element-in-an-array](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0215-kth-largest-element-in-an-array/) | undefined |
+| [0406-queue-reconstruction-by-height](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0406-queue-reconstruction-by-height/) | undefined |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -235,4 +237,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0438-find-all-anagrams-in-a-string](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0438-find-all-anagrams-in-a-string/) | undefined |
+## Binary Indexed Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0406-queue-reconstruction-by-height](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0406-queue-reconstruction-by-height/) | undefined |
+## Segment Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0406-queue-reconstruction-by-height](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0406-queue-reconstruction-by-height/) | undefined |
 <!---LeetCode Topics End-->
