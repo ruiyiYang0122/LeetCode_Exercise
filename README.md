@@ -139,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0198-house-robber/) | undefined |
 | [0221-maximal-square](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0221-maximal-square/) | undefined |
 | [0322-coin-change](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0322-coin-change/) | undefined |
+| [0338-counting-bits](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0338-counting-bits/) | undefined |
 | [0416-partition-equal-subset-sum](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0416-partition-equal-subset-sum/) | undefined |
 | [0494-target-sum](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0494-target-sum/) | undefined |
 | [0647-palindromic-substrings](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0647-palindromic-substrings/) | undefined |
@@ -229,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0136-single-number](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0136-single-number/) | undefined |
+| [0338-counting-bits](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0338-counting-bits/) | undefined |
 | [0461-hamming-distance](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0461-hamming-distance/) | undefined |
 ## 背包问题
 | Problem Name | Difficulty |
