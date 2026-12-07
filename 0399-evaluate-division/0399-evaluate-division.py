@@ -43,7 +43,7 @@ class Solution:
         def union(x, y, value):
             root_x = find(x)
             root_y = find(y)
-            #如果两个节点的根相同，就合并到同一个根之下
+            #如果两个节点的根不相同，就合并到同一个根之下
             if root_x != root_y:
                 parent[root_x] = root_y
                 #更新权重值
