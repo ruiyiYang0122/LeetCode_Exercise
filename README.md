@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0139-word-break](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0139-word-break/) | undefined |
 | [0208-implement-trie-prefix-tree](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0208-implement-trie-prefix-tree/) | undefined |
+| [0399-evaluate-division](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0399-evaluate-division/) | undefined |
 | [0438-find-all-anagrams-in-a-string](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0438-find-all-anagrams-in-a-string/) | undefined |
 | [0647-palindromic-substrings](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0647-palindromic-substrings/) | undefined |
 ## Linked List
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0207-course-schedule/) | undefined |
 | [0226-invert-binary-tree](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0226-invert-binary-tree/) | undefined |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | undefined |
+| [0399-evaluate-division](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0399-evaluate-division/) | undefined |
 | [0437-path-sum-iii](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0437-path-sum-iii/) | undefined |
 ## Binary Tree
 | Problem Name | Difficulty |
@@ -106,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0221-maximal-square](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0221-maximal-square/) | undefined |
 | [0238-product-of-array-except-self](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0238-product-of-array-except-self/) | undefined |
 | [0322-coin-change](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0322-coin-change/) | undefined |
+| [0399-evaluate-division](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0399-evaluate-division/) | undefined |
 | [0406-queue-reconstruction-by-height](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0406-queue-reconstruction-by-height/) | undefined |
 | [0416-partition-equal-subset-sum](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0416-partition-equal-subset-sum/) | undefined |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | undefined |
@@ -122,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0207-course-schedule/) | undefined |
 | [0226-invert-binary-tree](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0226-invert-binary-tree/) | undefined |
 | [0322-coin-change](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0322-coin-change/) | undefined |
+| [0399-evaluate-division](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0399-evaluate-division/) | undefined |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -163,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0207-course-schedule/) | undefined |
+| [0399-evaluate-division](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0399-evaluate-division/) | undefined |
 ## Topological Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -176,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0128-longest-consecutive-sequence/) | undefined |
 | [0200-number-of-islands](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0200-number-of-islands/) | undefined |
+| [0399-evaluate-division](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0399-evaluate-division/) | undefined |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -245,4 +251,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0406-queue-reconstruction-by-height](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0406-queue-reconstruction-by-height/) | undefined |
+## Shortest Path
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0399-evaluate-division](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0399-evaluate-division/) | undefined |
+## Floyd 算法
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0399-evaluate-division](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0399-evaluate-division/) | undefined |
+## Bellman–Ford 算法
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0399-evaluate-division](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0399-evaluate-division/) | undefined |
 <!---LeetCode Topics End-->
