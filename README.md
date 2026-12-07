@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0139-word-break](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0139-word-break/) | undefined |
 | [0208-implement-trie-prefix-tree](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0208-implement-trie-prefix-tree/) | undefined |
+| [0394-decode-string](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0394-decode-string/) | undefined |
 | [0399-evaluate-division](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0399-evaluate-division/) | undefined |
 | [0438-find-all-anagrams-in-a-string](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0438-find-all-anagrams-in-a-string/) | undefined |
 | [0647-palindromic-substrings](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0647-palindromic-substrings/) | undefined |
@@ -88,12 +89,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0155-min-stack](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0155-min-stack/) | undefined |
 | [0234-palindrome-linked-list](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0234-palindrome-linked-list/) | undefined |
+| [0394-decode-string](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0394-decode-string/) | undefined |
 | [0739-daily-temperatures](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0739-daily-temperatures/) | undefined |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0206-reverse-linked-list](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0206-reverse-linked-list/) | undefined |
 | [0234-palindrome-linked-list](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0234-palindrome-linked-list/) | undefined |
+| [0394-decode-string](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0394-decode-string/) | undefined |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
