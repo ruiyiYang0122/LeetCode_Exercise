@@ -104,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0121-best-time-to-buy-and-sell-stock/) | undefined |
 | [0128-longest-consecutive-sequence](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0128-longest-consecutive-sequence/) | undefined |
 | [0136-single-number](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0136-single-number/) | undefined |
 | [0139-word-break](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0139-word-break/) | undefined |
@@ -137,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0121-best-time-to-buy-and-sell-stock/) | undefined |
 | [0139-word-break](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0139-word-break/) | undefined |
 | [0152-maximum-product-subarray](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0152-maximum-product-subarray/) | undefined |
 | [0198-house-robber](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0198-house-robber/) | undefined |
