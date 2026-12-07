@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0160-intersection-of-two-linked-lists/) | undefined |
 | [0169-majority-element](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0169-majority-element/) | undefined |
 | [0208-implement-trie-prefix-tree](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0208-implement-trie-prefix-tree/) | undefined |
+| [0347-top-k-frequent-elements](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0347-top-k-frequent-elements/) | undefined |
 | [0438-find-all-anagrams-in-a-string](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0438-find-all-anagrams-in-a-string/) | undefined |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | undefined |
 ## String
@@ -111,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0221-maximal-square](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0221-maximal-square/) | undefined |
 | [0238-product-of-array-except-self](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0238-product-of-array-except-self/) | undefined |
 | [0322-coin-change](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0322-coin-change/) | undefined |
+| [0347-top-k-frequent-elements](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0347-top-k-frequent-elements/) | undefined |
 | [0399-evaluate-division](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0399-evaluate-division/) | undefined |
 | [0406-queue-reconstruction-by-height](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0406-queue-reconstruction-by-height/) | undefined |
 | [0416-partition-equal-subset-sum](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0416-partition-equal-subset-sum/) | undefined |
@@ -151,21 +153,25 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0148-sort-list/) | undefined |
 | [0169-majority-element](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0169-majority-element/) | undefined |
 | [0215-kth-largest-element-in-an-array](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0215-kth-largest-element-in-an-array/) | undefined |
+| [0347-top-k-frequent-elements](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0347-top-k-frequent-elements/) | undefined |
 ## Quickselect
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0215-kth-largest-element-in-an-array/) | undefined |
+| [0347-top-k-frequent-elements](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0347-top-k-frequent-elements/) | undefined |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0148-sort-list](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0148-sort-list/) | undefined |
 | [0169-majority-element](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0169-majority-element/) | undefined |
 | [0215-kth-largest-element-in-an-array](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0215-kth-largest-element-in-an-array/) | undefined |
+| [0347-top-k-frequent-elements](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0347-top-k-frequent-elements/) | undefined |
 | [0406-queue-reconstruction-by-height](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0406-queue-reconstruction-by-height/) | undefined |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0215-kth-largest-element-in-an-array/) | undefined |
+| [0347-top-k-frequent-elements](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0347-top-k-frequent-elements/) | undefined |
 ## Graph
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -189,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0169-majority-element/) | undefined |
+| [0347-top-k-frequent-elements](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0347-top-k-frequent-elements/) | undefined |
 ## 摩尔投票算法
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -266,4 +273,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0399-evaluate-division](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0399-evaluate-division/) | undefined |
+## Bucket Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0347-top-k-frequent-elements](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0347-top-k-frequent-elements/) | undefined |
 <!---LeetCode Topics End-->
