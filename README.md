@@ -115,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0215-kth-largest-element-in-an-array/) | undefined |
 | [0221-maximal-square](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0221-maximal-square/) | undefined |
 | [0238-product-of-array-except-self](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0238-product-of-array-except-self/) | undefined |
+| [0300-longest-increasing-subsequence](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0300-longest-increasing-subsequence/) | undefined |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0309-best-time-to-buy-and-sell-stock-with-cooldown/) | undefined |
 | [0322-coin-change](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0322-coin-change/) | undefined |
 | [0347-top-k-frequent-elements](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0347-top-k-frequent-elements/) | undefined |
@@ -144,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0152-maximum-product-subarray/) | undefined |
 | [0198-house-robber](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0198-house-robber/) | undefined |
 | [0221-maximal-square](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0221-maximal-square/) | undefined |
+| [0300-longest-increasing-subsequence](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0300-longest-increasing-subsequence/) | undefined |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0309-best-time-to-buy-and-sell-stock-with-cooldown/) | undefined |
 | [0322-coin-change](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0322-coin-change/) | undefined |
 | [0337-house-robber-iii](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0337-house-robber-iii/) | undefined |
@@ -291,4 +293,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0337-house-robber-iii](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0337-house-robber-iii/) | undefined |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0300-longest-increasing-subsequence](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0300-longest-increasing-subsequence/) | undefined |
+## 最长上升子序列
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0300-longest-increasing-subsequence](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0300-longest-increasing-subsequence/) | undefined |
 <!---LeetCode Topics End-->
