@@ -118,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0215-kth-largest-element-in-an-array/) | undefined |
 | [0221-maximal-square](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0221-maximal-square/) | undefined |
 | [0238-product-of-array-except-self](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0238-product-of-array-except-self/) | undefined |
+| [0240-search-a-2d-matrix-ii](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0240-search-a-2d-matrix-ii/) | undefined |
 | [0253-meeting-rooms-ii](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0253-meeting-rooms-ii/) | undefined |
 | [0283-move-zeroes](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0283-move-zeroes/) | undefined |
 | [0287-find-the-duplicate-number](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0287-find-the-duplicate-number/) | undefined |
@@ -166,12 +167,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0200-number-of-islands/) | undefined |
 | [0221-maximal-square](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0221-maximal-square/) | undefined |
+| [0240-search-a-2d-matrix-ii](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0240-search-a-2d-matrix-ii/) | undefined |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0148-sort-list](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0148-sort-list/) | undefined |
 | [0169-majority-element](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0169-majority-element/) | undefined |
 | [0215-kth-largest-element-in-an-array](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0215-kth-largest-element-in-an-array/) | undefined |
+| [0240-search-a-2d-matrix-ii](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0240-search-a-2d-matrix-ii/) | undefined |
 | [0347-top-k-frequent-elements](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0347-top-k-frequent-elements/) | undefined |
 ## Quickselect
 | Problem Name | Difficulty |
@@ -311,6 +314,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0240-search-a-2d-matrix-ii](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0240-search-a-2d-matrix-ii/) | undefined |
 | [0287-find-the-duplicate-number](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0287-find-the-duplicate-number/) | undefined |
 | [0300-longest-increasing-subsequence](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0300-longest-increasing-subsequence/) | undefined |
 ## 最长上升子序列
