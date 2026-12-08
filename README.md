@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0148-sort-list/) | undefined |
 | [0160-intersection-of-two-linked-lists](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0160-intersection-of-two-linked-lists/) | undefined |
 | [0234-palindrome-linked-list](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0234-palindrome-linked-list/) | undefined |
+| [0253-meeting-rooms-ii](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0253-meeting-rooms-ii/) | undefined |
 | [0283-move-zeroes](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0283-move-zeroes/) | undefined |
 | [0287-find-the-duplicate-number](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0287-find-the-duplicate-number/) | undefined |
 | [0647-palindromic-substrings](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0647-palindromic-substrings/) | undefined |
@@ -117,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0215-kth-largest-element-in-an-array/) | undefined |
 | [0221-maximal-square](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0221-maximal-square/) | undefined |
 | [0238-product-of-array-except-self](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0238-product-of-array-except-self/) | undefined |
+| [0253-meeting-rooms-ii](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0253-meeting-rooms-ii/) | undefined |
 | [0283-move-zeroes](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0283-move-zeroes/) | undefined |
 | [0287-find-the-duplicate-number](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0287-find-the-duplicate-number/) | undefined |
 | [0300-longest-increasing-subsequence](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0300-longest-increasing-subsequence/) | undefined |
@@ -182,12 +184,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0148-sort-list/) | undefined |
 | [0169-majority-element](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0169-majority-element/) | undefined |
 | [0215-kth-largest-element-in-an-array](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0215-kth-largest-element-in-an-array/) | undefined |
+| [0253-meeting-rooms-ii](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0253-meeting-rooms-ii/) | undefined |
 | [0347-top-k-frequent-elements](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0347-top-k-frequent-elements/) | undefined |
 | [0406-queue-reconstruction-by-height](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0406-queue-reconstruction-by-height/) | undefined |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0215-kth-largest-element-in-an-array/) | undefined |
+| [0253-meeting-rooms-ii](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0253-meeting-rooms-ii/) | undefined |
 | [0347-top-k-frequent-elements](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0347-top-k-frequent-elements/) | undefined |
 ## Graph
 | Problem Name | Difficulty |
@@ -221,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0238-product-of-array-except-self](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0238-product-of-array-except-self/) | undefined |
+| [0253-meeting-rooms-ii](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0253-meeting-rooms-ii/) | undefined |
 ## Merge Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -320,4 +325,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0279-perfect-squares](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0279-perfect-squares/) | undefined |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0253-meeting-rooms-ii](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0253-meeting-rooms-ii/) | undefined |
 <!---LeetCode Topics End-->
