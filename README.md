@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0148-sort-list/) | undefined |
 | [0160-intersection-of-two-linked-lists](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0160-intersection-of-two-linked-lists/) | undefined |
 | [0234-palindrome-linked-list](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0234-palindrome-linked-list/) | undefined |
+| [0287-find-the-duplicate-number](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0287-find-the-duplicate-number/) | undefined |
 | [0647-palindromic-substrings](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0647-palindromic-substrings/) | undefined |
 ## Tree
 | Problem Name | Difficulty |
@@ -115,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0215-kth-largest-element-in-an-array/) | undefined |
 | [0221-maximal-square](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0221-maximal-square/) | undefined |
 | [0238-product-of-array-except-self](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0238-product-of-array-except-self/) | undefined |
+| [0287-find-the-duplicate-number](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0287-find-the-duplicate-number/) | undefined |
 | [0300-longest-increasing-subsequence](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0300-longest-increasing-subsequence/) | undefined |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0309-best-time-to-buy-and-sell-stock-with-cooldown/) | undefined |
 | [0322-coin-change](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0322-coin-change/) | undefined |
@@ -228,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0141-linked-list-cycle](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0141-linked-list-cycle/) | undefined |
 | [0142-linked-list-cycle-ii](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0142-linked-list-cycle-ii/) | undefined |
+| [0287-find-the-duplicate-number](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0287-find-the-duplicate-number/) | undefined |
 ## Memoization
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -240,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0136-single-number](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0136-single-number/) | undefined |
+| [0287-find-the-duplicate-number](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0287-find-the-duplicate-number/) | undefined |
 | [0338-counting-bits](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0338-counting-bits/) | undefined |
 | [0461-hamming-distance](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0461-hamming-distance/) | undefined |
 ## 背包问题
@@ -296,9 +300,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0287-find-the-duplicate-number](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0287-find-the-duplicate-number/) | undefined |
 | [0300-longest-increasing-subsequence](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0300-longest-increasing-subsequence/) | undefined |
 ## 最长上升子序列
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0300-longest-increasing-subsequence/) | undefined |
+## 抽屉原理
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0287-find-the-duplicate-number](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0287-find-the-duplicate-number/) | undefined |
 <!---LeetCode Topics End-->
