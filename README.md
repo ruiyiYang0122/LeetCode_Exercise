@@ -139,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0200-number-of-islands/) | undefined |
 | [0207-course-schedule](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0207-course-schedule/) | undefined |
 | [0226-invert-binary-tree](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0226-invert-binary-tree/) | undefined |
+| [0279-perfect-squares](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0279-perfect-squares/) | undefined |
 | [0322-coin-change](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0322-coin-change/) | undefined |
 | [0399-evaluate-division](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0399-evaluate-division/) | undefined |
 ## Dynamic Programming
@@ -149,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0152-maximum-product-subarray/) | undefined |
 | [0198-house-robber](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0198-house-robber/) | undefined |
 | [0221-maximal-square](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0221-maximal-square/) | undefined |
+| [0279-perfect-squares](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0279-perfect-squares/) | undefined |
 | [0300-longest-increasing-subsequence](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0300-longest-increasing-subsequence/) | undefined |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0309-best-time-to-buy-and-sell-stock-with-cooldown/) | undefined |
 | [0322-coin-change](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0322-coin-change/) | undefined |
@@ -251,12 +253,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## 背包问题
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0279-perfect-squares](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0279-perfect-squares/) | undefined |
 | [0322-coin-change](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0322-coin-change/) | undefined |
 | [0416-partition-equal-subset-sum](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0416-partition-equal-subset-sum/) | undefined |
 | [0494-target-sum](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0494-target-sum/) | undefined |
 ## 完全背包
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0279-perfect-squares](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0279-perfect-squares/) | undefined |
 | [0322-coin-change](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0322-coin-change/) | undefined |
 ## Backtracking
 | Problem Name | Difficulty |
@@ -312,4 +316,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0287-find-the-duplicate-number](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0287-find-the-duplicate-number/) | undefined |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0279-perfect-squares](https://github.com/ruiyiYang0122/LeetCode_Exercise/tree/main/0279-perfect-squares/) | undefined |
 <!---LeetCode Topics End-->
